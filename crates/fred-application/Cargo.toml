@@ -1,0 +1,20 @@
+[package]
+name = "fred-application"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Application layer - use cases and orchestration for Fred Hedge Fund"
+
+[dependencies]
+fred-domain = { path = "../fred-domain" }
+tokio.workspace = true
+async-trait.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+tokio-test = "0.4"

@@ -1,0 +1,17 @@
+[package]
+name = "fred-domain"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Core domain logic for Fred Hedge Fund - pure business logic with no external dependencies"
+
+[dependencies]
+thiserror.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+serde.workspace = true
+
+[dev-dependencies]

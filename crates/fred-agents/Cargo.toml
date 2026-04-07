@@ -1,0 +1,20 @@
+[package]
+name = "fred-agents"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Trading agent implementations for Fred Hedge Fund"
+
+[dependencies]
+fred-domain = { path = "../fred-domain" }
+fred-application = { path = "../fred-application" }
+tokio.workspace = true
+async-trait.workspace = true
+tracing.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]

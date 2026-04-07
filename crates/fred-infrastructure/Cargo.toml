@@ -1,0 +1,24 @@
+[package]
+name = "fred-infrastructure"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Infrastructure layer - external adapters and implementations for Fred Hedge Fund"
+
+[dependencies]
+fred-domain = { path = "../fred-domain" }
+fred-application = { path = "../fred-application" }
+tokio.workspace = true
+reqwest.workspace = true
+async-trait.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+opentelemetry.workspace = true
+
+[dev-dependencies]
+wiremock = "0.6"
